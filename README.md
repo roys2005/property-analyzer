@@ -1,20 +1,71 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+<img alt="GHBanner" src="public/visily-multicomponents.png" />
+
+# Property Analyzer
+
+An AI-powered web application for analyzing property details, built with React and Vite.
+
 </div>
 
-# Run and deploy your AI Studio app
+## Overview
 
-This contains everything you need to run your app locally.
+Property Analyzer is an intelligent tool designed to help you evaluate and analyze properties quickly and effectively. By leveraging the power of Google's Gemini API, the application processes property-related data to provide useful insights directly from your browser.
 
-View your app in AI Studio: https://ai.studio/apps/6b653c9c-e8c9-468b-9a16-43acd56135f1
+## Features
 
-## Run Locally
+- **AI-Powered Analysis**: Utilizes the Gemini API to analyze property information intelligently.
+- **Modern Tech Stack**: Built with React and Vite for a fast, responsive, and seamless user experience.
+- **Local Development Ready**: Easy to set up, configure, and run on your local machine.
 
-**Prerequisites:**  Node.js
+## Prerequisites
 
+Before you begin, ensure you have the following installed on your machine:
+- [Node.js](https://nodejs.org/en/) (v18.x or higher recommended)
+- A Gemini API Key. You can obtain one by signing up at [Google AI Studio](https://aistudio.google.com/app/apikey).
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Getting Started
+
+Follow these step-by-step instructions to get a copy of the project up and running on your local machine for development and testing.
+
+### 1. Download or Clone the Repository
+
+Download the source code as a ZIP file and extract it, or clone the repository using Git:
+
+```bash
+git clone https://github.com/roys2005/property-analyzer.git
+cd property-analyzer-app-repo/property-analyzer
+```
+*(Note: adjust your `cd` path depending on where you cloned or extracted the project)*
+
+### 2. Install Dependencies
+
+Navigate to the project root directory and install all required npm packages:
+
+```bash
+npm install
+```
+
+### 3. Configure Environment Variables
+
+Create a new file named `.env.local` in the root directory of the project. Open the file and add your Gemini API key:
+
+```env
+GEMINI_API_KEY=your_actual_api_key_here
+```
+*Make sure not to commit this file to version control to keep your API key secure.*
+
+### 4. Run the Development Server
+
+Start the Vite development server to view the app locally:
+
+```bash
+npm run dev
+```
+
+The application will start, and you can view it by opening `http://localhost:5173/` (or the port specified in your terminal) in your preferred web browser.
+
+## Built With
+
+- [React](https://react.dev/) - A JavaScript library for building user interfaces
+- [Vite](https://vitejs.dev/) - Next Generation Frontend Tooling
+- [Gemini API](https://deepmind.google/technologies/gemini/) - AI models for advanced analysis
